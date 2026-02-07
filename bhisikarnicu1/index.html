@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Book Appointment | Bhisikar NICU</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<!-- Top Bar -->
+<div class="top-bar">
+    <div class="top-bar-content">
+        <div class="contact-info">
+            <span>📍 KIMS Cuddle, Nagpur, Maharashtra, 440001</span>
+            <span>📞 0712 678 9100</span>
+        </div>
+        <div class="social-icons">
+            <a class="googleicon" title="Google" href="#"><i class="fab fa-google"></i> <span class="mobiletext02"></span></a>
+        <a class="linkedinicon" title="Linkedin" href="#"><i class="fab fa-linkedin-in"></i> <span class="mobiletext02"></span></a>
+        <a class="twittericon" title="Twitter" href="#"><i class="fab fa-twitter"></i> <span class="mobiletext02"></span></a>
+        <a class="facebookicon" title="Facebook" href="#"><i class="fab fa-facebook-f"></i> <span class="mobiletext02"></span></a>
+        </div>
+    </div>
+</div>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="navbar-content">
+        <a href="#" class="logo">DB Dr. Bhisikar NICU Clinic & Care</a>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Reviews</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#" class="appointment-btn-nav">Make an Appointment</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Main Content -->
+<section class="main-content">
+    <h1 class="main-heading">With a Touch of <span class="kindness">Kindness</span></h1>
+    <p class="main-description">
+        At DB Dr. Bhisikar NICU Clinic & Care, we believe that medical excellence should always be delivered with compassion. Our state-of-the-art Neonatal Intensive Care Unit (NICU) combines cutting-edge technology with a gentle, human touch to give your newborn the best possible start in life.
+    </p>
+</section>
+<!-- Floating Actions -->
+<section class="appointment-section">
+    <div class="container">
+        <h2>Appointment Details</h2>
+        <div class="form-grid">
+            <div>
+                <label>Location</label>
+                <select name="location" required>
+                    <option value="">Select Location</option>
+                    <option value="santacruz">NAGPUR</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Speciality</label>
+                <select name="specialty" required>
+                    <option value="">Select Speciality</option>
+                    <option value="paediatrics">Department of Paediatrics</option>
+                    <option value="nicu">NICU</option>
+                    <option value="neonatology">Neonatology</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Doctor</label>
+                <select name="doctor_name" required>
+                    <option value="">Select Doctor</option>
+                    <option value="dr_sharma">Dr.Swapnil Bhisikar
+                    </option>
+                    <option value="dr_patil">Dr. R. Patil</option>
+                    <option value="dr_mehta">Dr. S. Mehta</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Appointment Date</label>
+                <input type="date" name="appointment_date" required>
+            </div>
+
+            <div class="form-group">
+                <label>Appointment Time</label>
+                <select id="appointmentTime" name="appointment_time" required>
+                    <option value="">Select Time</option>
+                    <option value="morning">Morning (9:00 AM – 12:00 PM)</option>
+                    <option value="afternoon">Afternoon (12:00 PM – 4:00 PM)</option>
+                    <option value="evening">Evening (4:00 PM – 8:00 PM)</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Mother name</label>
+                <input type="text" name="Mother_name" required>
+            </div>
+
+            <div>
+                <label>Father Name</label>
+                <input type="text" name="Father_name" required>
+            </div>
+
+            <div>
+                <label>Mobile Number</label>
+                <input type="tel" name="mobile" maxlength="10" pattern="[0-9]{10}" required>
+            </div>
+
+            <div>
+                <label>Email (optional)</label>
+                <input type="email" name="email">
+            </div>
+        </div>
+        <div class="message-box">
+            <h3>Type Your Message to NICU Team</h3>
+            <form class="message-form" id="messageForm">
+                <textarea class="message-input" placeholder="Write your question or concern here..." required></textarea>
+            </form>
+            <div class="message-status" id="messageStatus"></div>
+        </div>
+
+        <!-- Terms and Conditions -->
+        <div class="terms-section">
+            <label class="checkbox-label">
+                <input type="checkbox" name="terms" required>
+                <span class="checkmark"></span>
+                I agree to the <a href="#" class="terms-link">Terms and Conditions</a> and <a href="#" class="privacy-link">Privacy Policy</a>
+            </label>
+        </div>
+
+        <button type="submit" class="primary-btn">Confirm Appointment</button>
+    </form>
+
+    <div class="success" id="successMsg" style="display: none;">
+        ✅ Appointment booked successfully!
+    </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer" class="clinic-footer">
+
+    <!-- COLUMN 1: CLINIC INFO -->
+    <div class="clinic-footer-col">
+      <h3 class="clinic-footer-heading">Dr. Swapnil Bhisikar</h3>
+
+      <p class="clinic-footer-text">
+        KIIMS Cuddle (KIMS-KINGSWAY Hospitals Campus),<br />
+        44, Parwana Bhawan, Kingsway, Nagpur, Maharashtra.
+      </p>
+
+      <p class="clinic-footer-text">
+        <b>Phone:</b>
+        <a href="tel:+917126789100">+91 7126789100</a>
+      </p>
+
+      <p class="clinic-footer-text">
+        <b>Email:</b>
+        <a href="mailto:opoperations.nagpur@kimscuddles.com">opoperations.nagpur@kimscuddles.com</a>
+      </p>
+
+      <!-- Social Icons -->
+      <div class="clinic-footer-social">
+        <a href="#" class="social-btn fb" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="#" class="social-btn ig" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="#" class="social-btn ln" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- COLUMN 2: WORKING HOURS -->
+    <div class="clinic-footer-col working">
+      <h3 class="clinic-footer-heading">Working Hours</h3>
+
+      <ul class="clinic-footer-hours">
+        <li><span>Mon - Wed:</span> <b>9:00 AM - 7:00 PM</b></li>
+        <li><span>Thursday:</span> <b>9:00 AM - 6:30 PM</b></li>
+        <li><span>Friday:</span> <b>9:00 AM - 6:00 PM</b></li>
+        <li><span>Sat - Sun:</span> <b>Closed</b></li>
+      </ul>
+    </div>
+
+    <!-- COLUMN 3: EMERGENCY -->
+    <div class="clinic-footer-col">
+      <h3 class="clinic-footer-heading">Emergency Cases</h3>
+
+      <p class="clinic-footer-emergency">
+        <i class="fas fa-phone-alt"></i> Emergency Helpline
+      </p>
+
+      <h4 class="clinic-footer-number">
+        <a href="tel:+917126789100">+91 7126789100</a>
+      </h4>
+
+      <p class="clinic-footer-text">
+        In case of urgent medical concern, please call immediately. We provide guidance and support for newborn and child care emergencies.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="clinic-footer-bottom">
+    <p>
+      &copy; <span id="year"></span> Dr. Swapnil Bhisikar - KIIMS Cuddle, Nagpur. All Rights Reserved.
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
